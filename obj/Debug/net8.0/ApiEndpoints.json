@@ -1,0 +1,70 @@
+[
+  {
+    "ContainingType": "TradePositionService.Controllers.PositionController",
+    "Method": "CreatePosition",
+    "RelativePath": "api/positions",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TradePositionService.Controllers.PositionController",
+    "Method": "UpdatePosition",
+    "RelativePath": "api/positions",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TradePositionService.Controllers.TradesController",
+    "Method": "CreateTrade",
+    "RelativePath": "api/Trades",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TradePositionService.Models.TradeCreateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TradePositionService.Controllers.TradesController",
+    "Method": "GetPositions",
+    "RelativePath": "api/Trades/account/{accountId}/positions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TradePositionService.Controllers.TradesController",
+    "Method": "GetTrades",
+    "RelativePath": "api/Trades/account/{accountId}/trades",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
